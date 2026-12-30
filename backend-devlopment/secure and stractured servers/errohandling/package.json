@@ -1,0 +1,20 @@
+{
+  "name": "errohandling",
+  "version": "1.0.0",
+  "description": "- error handling - move to the folder",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsx app.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.13",
+    "typescript": "^7.0.2"
+  }
+   
+}
